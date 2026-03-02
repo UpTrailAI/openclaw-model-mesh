@@ -196,31 +196,22 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   console.log('🧪 Classifier Self-Test\n');
   
   const testCases = [
-    {
-      name: 'Simple question',
-      prompt: 'What is the capital of France?',
-      expectedTier: 'SIMPLE'
-    },
-    {
-      name: 'Code generation',
-      prompt: 'Write a function in JavaScript that implements binary search',
-      expectedTier: 'MEDIUM'
-    },
-    {
-      name: 'Complex reasoning',
-      prompt: 'Prove that the square root of 2 is irrational using proof by contradiction',
-      expectedTier: 'REASONING'
-    },
-    {
-      name: 'Technical architecture',
-      prompt: 'Design a distributed microservices architecture for a high-throughput API with kubernetes deployment pipeline',
-      expectedTier: 'COMPLEX'
-    },
-    {
-      name: 'Multi-step task',
-      prompt: 'First analyze the requirements, then design the schema, and finally implement the migration',
-      expectedTier: 'MEDIUM'
-    }
+    // SIMPLE tier
+    { name: 'Simple question', prompt: 'What is the capital of France?', expectedTier: 'SIMPLE' },
+    { name: 'Simple greeting', prompt: 'Hello, how are you?', expectedTier: 'SIMPLE' },
+    { name: 'Simple lookup', prompt: 'Who is the CEO of Apple?', expectedTier: 'SIMPLE' },
+    { name: 'Translation', prompt: 'Translate hello to Spanish', expectedTier: 'SIMPLE' },
+    // MEDIUM tier
+    { name: 'Code generation', prompt: 'Write a function in JavaScript that implements binary search', expectedTier: 'MEDIUM' },
+    { name: 'React component', prompt: 'Write a React component for a search bar with debounce and TypeScript', expectedTier: 'MEDIUM' },
+    { name: 'Email draft', prompt: 'Draft a professional email requesting API access for our SaaS platform', expectedTier: 'MEDIUM' },
+    { name: 'Multi-step task', prompt: 'First analyze the requirements, then design the schema, and finally implement the migration', expectedTier: 'MEDIUM' },
+    // COMPLEX tier
+    { name: 'Technical architecture', prompt: 'Design a distributed microservices architecture for a high-throughput payment processing API with kubernetes, database sharding, and event-driven communication', expectedTier: 'COMPLEX' },
+    { name: 'Full-stack build', prompt: 'Build a complete authentication system with OAuth, JWT tokens, Redis session store, rate limiting middleware, and PostgreSQL user management', expectedTier: 'COMPLEX' },
+    // REASONING tier
+    { name: 'Math proof', prompt: 'Prove that the square root of 2 is irrational using proof by contradiction', expectedTier: 'REASONING' },
+    { name: 'Formal logic', prompt: 'Derive the solution step by step using mathematical induction and prove the theorem formally', expectedTier: 'REASONING' },
   ];
   
   for (const testCase of testCases) {

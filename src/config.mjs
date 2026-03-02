@@ -46,10 +46,18 @@ export const CONFIG = {
   KEYWORDS: {
     codePresence: {
       keywords: ['function', 'class', 'import', 'def', 'SELECT', 'async', 'await', 
-                 'const', 'let', 'var', 'return', '```', 'export', 'module', 'package'],
+                 'const', 'let', 'var', 'return', '```', 'export', 'module', 'package',
+                 'component', 'hook', 'useState', 'useEffect', 'props', 'render',
+                 'typescript', 'react', 'nextjs', 'next.js', 'express', 'fastify',
+                 'trpc', 'graphql', 'prisma', 'drizzle', 'sequelize', 'mongoose',
+                 'middleware', 'handler', 'controller', 'repository', 'interface',
+                 'type ', 'enum', 'struct', 'impl', 'trait', 'generic',
+                 'npm', 'yarn', 'pnpm', 'pip', 'cargo', 'gradle',
+                 'debug', 'refactor', 'lint', 'compile', 'transpile', 'bundle',
+                 'regex', 'parse', 'serialize', 'callback', 'promise', '.map(', '.filter('],
       low: 1,
       high: 3,
-      scores: { none: -0.5, low: 0.3, high: 1.0 }
+      scores: { none: -0.5, low: 0.5, high: 1.0 }
     },
     reasoningMarkers: {
       keywords: ['prove', 'theorem', 'derive', 'step by step', 'chain of thought', 
@@ -62,10 +70,19 @@ export const CONFIG = {
     technicalTerms: {
       keywords: ['algorithm', 'optimize', 'architecture', 'distributed', 'kubernetes',
                  'microservice', 'database', 'infrastructure', 'backend', 'frontend',
-                 'api', 'protocol', 'framework'],
+                 'api', 'protocol', 'framework', 'scalable', 'high-throughput',
+                 'load balancer', 'caching', 'replication', 'failover', 'sharding',
+                 'event-driven', 'message queue', 'pub/sub', 'webhook', 'oauth',
+                 'authentication', 'authorization', 'encryption', 'ssl', 'tls',
+                 'cdn', 'reverse proxy', 'nginx', 'rate limit', 'circuit breaker',
+                 'monitoring', 'observability', 'logging', 'tracing', 'metrics',
+                 'containeriz', 'orchestrat', 'provisioning', 'terraform', 'ansible',
+                 'postgresql', 'redis', 'mongodb', 'elasticsearch', 'kafka',
+                 'concurrency', 'thread', 'mutex', 'deadlock', 'race condition',
+                 'latency', 'throughput', 'bandwidth', 'horizontal scal'],
       low: 1,
       high: 3,
-      scores: { none: -0.3, low: 0.4, high: 0.8 }
+      scores: { none: -0.3, low: 0.5, high: 1.0 }
     },
     creativeMarkers: {
       keywords: ['story', 'poem', 'compose', 'brainstorm', 'creative', 'imagine',
@@ -84,7 +101,9 @@ export const CONFIG = {
     },
     imperativeVerbs: {
       keywords: ['build', 'create', 'implement', 'design', 'develop', 'construct',
-                 'generate', 'deploy', 'configure', 'set up', 'establish', 'engineer'],
+                 'generate', 'deploy', 'configure', 'set up', 'establish', 'engineer',
+                 'write a', 'refactor', 'migrate', 'integrate', 'scaffold', 'bootstrap',
+                 'architect', 'restructure', 'optimize', 'automate', 'provision'],
       low: 1,
       high: 2,
       scores: { none: -0.2, low: 0.4, high: 0.8 }
@@ -118,10 +137,16 @@ export const CONFIG = {
     },
     domainSpecific: {
       keywords: ['api', 'endpoint', 'schema', 'migration', 'deployment', 'pipeline',
-                 'ci/cd', 'docker', 'terraform', 'webpack', 'kubernetes', 'aws', 'gcp'],
+                 'ci/cd', 'docker', 'terraform', 'webpack', 'kubernetes', 'aws', 'gcp',
+                 'vercel', 'railway', 'heroku', 'cloudflare', 'supabase', 'firebase',
+                 'stripe', 'twilio', 'sendgrid', 'elevenlabs', 'openai',
+                 'github actions', 'jenkins', 'gitlab', 'bitbucket',
+                 'jest', 'vitest', 'cypress', 'playwright', 'testing',
+                 'monorepo', 'turborepo', 'nx', 'lerna',
+                 'rest', 'grpc', 'websocket', 'sse', 'polling'],
       low: 1,
       high: 3,
-      scores: { none: -0.2, low: 0.4, high: 0.8 }
+      scores: { none: -0.2, low: 0.5, high: 0.9 }
     }
   },
 
