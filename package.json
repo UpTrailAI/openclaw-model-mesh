@@ -1,0 +1,38 @@
+{
+  "name": "openclaw-model-mesh",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "The intelligent LLM router for OpenClaw — automatically routes every prompt to the best model for the job. No crypto, no accounts, just your API keys.",
+  "main": "src/server.mjs",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "dev": "node --watch src/server.mjs",
+    "test": "node src/classifier.mjs",
+    "classify": "node src/classifier.mjs"
+  },
+  "keywords": [
+    "openclaw",
+    "llm",
+    "router",
+    "model-routing",
+    "ai",
+    "openrouter",
+    "claude",
+    "gemini",
+    "deepseek",
+    "cost-optimization"
+  ],
+  "author": "UpTrailAI",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/UpTrailAI/openclaw-model-mesh.git"
+  },
+  "homepage": "https://github.com/UpTrailAI/openclaw-model-mesh#readme",
+  "bugs": {
+    "url": "https://github.com/UpTrailAI/openclaw-model-mesh/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
