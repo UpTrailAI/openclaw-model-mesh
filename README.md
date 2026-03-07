@@ -1,6 +1,6 @@
 # OpenClaw ModelMesh
 
-**The intelligent LLM router for [OpenClaw](https://github.com/openclaw/openclaw)** — automatically routes every prompt to the best model for the job.
+**The intelligent LLM router for [OpenClaw](https://github.com/openclaw/openclaw).** Automatically routes every prompt to the best model for the job.
 
 No crypto. No accounts. Just your API keys.
 
@@ -18,7 +18,7 @@ You → OpenClaw → ModelMesh → Best Model → Response
 
 ## Why?
 
-You're paying $15-75/M tokens for Claude Opus on every message — even "what time is it?". ModelMesh classifies each prompt and routes to the cheapest model that can handle it. Simple questions go to Gemini Flash ($0.10/M). Only complex tasks hit Opus.
+You're paying $15-75/M tokens for Claude Opus on every message, even "what time is it?". ModelMesh classifies each prompt and routes to the cheapest model that can handle it. Simple questions go to Gemini Flash ($0.10/M). Only complex tasks hit Opus.
 
 **Result: 60-80% cost reduction** with zero quality loss on tasks that matter.
 
@@ -281,7 +281,7 @@ PRs welcome! Especially for:
 
 ## License
 
-MIT — do whatever you want with it.
+MIT. Do whatever you want with it.
 
 ---
 
